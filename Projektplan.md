@@ -19,6 +19,8 @@ Jag har slagit ihop mina slutprojekt ifrån webbutveckling 1 kursen med webbserv
 
 5. (Databas med ER-diagram)
 
+![ER Diagram](public/img/Github_ER_Diagram.PNG)
+
 
 
 
