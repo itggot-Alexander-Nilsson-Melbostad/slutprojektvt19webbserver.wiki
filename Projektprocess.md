@@ -1,3 +1,17 @@
+# [2019-xx-xx] Lektionsarbete
+
+## Vad har jag gjort idag?
+
+idag har jag börjat om på hela sidan i samband med att sidans css blev så felplacerad i samband med övergången mellan projekten att det inte gick att fixa på en effektiv tid. Inloggsystem och att skapa användare funkar fortfarande men ska fixa resten av features snart.
+
+## Vad gick bra/dåligt?
+
+det som gick bra var att jag kunde börja om med arbetet och därmed kunna lägga upp en ny plan och skapa ett projekt som jag själv kan designa som jag vill och därmed göra den bättre. Jag kunde även strukturera sidan snabbt vilket gör att jag sedan kan börja göra de mer komplicerade featuresen under de kommande lektionerna utan att behöva tänka på en massa css och hur sidan ska se ut. Det som också gick bra var att jag kunde implementera de saker som obligatoriskt ska vara med på sidan så att jag kan lägga mer tid på att utveckla sidan med back end. Det som gick dåligt dock var att jag fumblade runt en del och ska lägga tid hemma för att strukturera utvecklingen så att jag kan börja jobba mer strukturerat än jag gjort innan.
+
+## Vad ska jag göra nästa gång?
+
+nästa gång blir hemma och då ska jag gå igenom hela arbetet och därmed börja med att strukturera arbetet så att jag inte lägger mer tid på att arbeta på saker som sen visar sig vara icke produktivt för att jag ändå måste börja om. det jag ska göra konkret är att göra ett review system så att användare kan lägga recensioner på våra produkter men även kunna lägga upp ett träningsschema som senare sparas i databasen och användare under sin profil ska kunna se för att sedan kunna följa för att underlätta för användaren då man inte måste göra om sitt schema varje gång man loggar in.
+
 # [2019-04-04] Lektionsarbete
 
 ## Vad har jag gjort idag?
