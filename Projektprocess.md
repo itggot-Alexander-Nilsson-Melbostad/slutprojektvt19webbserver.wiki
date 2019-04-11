@@ -1,4 +1,4 @@
-# [2019-xx-xx] Lektionsarbete
+# [2019-04-11] Lektionsarbete
 
 ## Vad har jag gjort idag?
 
