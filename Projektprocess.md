@@ -1,3 +1,33 @@
+# [2019-04-25] Lektionsarbete
+
+## Vad har jag gjort idag?
+
+Idag har jag färdigställt mitt reviewsystem och har därmed tagit hela lektionen till att jobba med min webshop och har dessutom lagt mycket tid åt att tänka på hur jag ska fortsätta för att kunna uppfylla kunskapskraven med exempelvis ett många till många relationer. Samtidigt har jag fortsatt med att göra färdigt mina säkerhetsfeatures som validering och så vidare. För att kunna få en överblick över databasen har jag haft en standup meeting med några kompisar för att sprida ideer om hur deras webshoper är uppbyggda och på så sett se om jag kan förbättra något eller ändra på strukturella fel som jag inte har tänkt på.  
+
+## Vad gick bra/dåligt?
+
+Det som gick bra var att jag fick färdigställt mitt reviewsystem så att all min mentala kraft kan läggas på annat som behövs för att projektet ska kunna fortsätta i hög hastighet och precision. Något som också var bra var att jag kunde yttra tankar och därmed få nya perspektiv på de olika routesen, säkerhetsfeatures, validering osv. Det som också är bra är att jag har förbättrat mina kunskaper inom att felsöka mina egna problem och att jag har fått djupare förståelse för det jag håller på med i projektet. En annan sak som var bra var att jag hade förberett ganska mycket inför denna lektionen genom att kolla igenom allt och planera vad jag skulle göra för att öka effektiviteten på sidan och dessutom kunde följa planen och återigen slippa att jobba mycket hemma som jag gärna slipper. Nånting som gick dåligt var att webshopen visade sig vara en av det svårare koncepten att implementera och det visade sig ta mycket längre tid än jag trott från början vilket sinkade ner projektet lite grann. Det var mycket som jag inte hade tänkt på utöver webshopen som exemeplvis vid inloggningen där allting funkade egentligen men problemet var att jag hade ett nickname som jag identifierade mina users med men det skapade problem idag vilket ledde till att jag fick ändra en del i min databas vilket blev komplicerat eftersom att databasen är det som jag utgick från början och därmed måste skriva om grunden vilket alltid kräver mer tid och energi.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång ska jag färdigställa min validering och börja tänka mer på säkerheten på sidan för att kunna nå säkerhetskraven på sidan. Jag har även lagt till en ny sida eftersom jag behöver något att redirecta till när sidan inte tycker om user input exempelvis. Andra saker som jag måste tänka på är SQL injection och även resonera över vad som kan missbrukas på sidan så att den blir så robust som den möjligtvis kan bli. 
+
+# [2019-04-18] Lektionsarbete
+
+## Vad har jag gjort idag?
+
+Idag har jag fortsatt med mitt reviewsystem och på så sätt utökat komplexiteten på sidan med olika relationer i databasen. I samband med att jag ändrade hela projektet förra gången så fick jag också bygga om min databas och då samtidigt som detta även bygga om hela mitt ER diagram för att det ska matcha mitt nya projekt. Utöver detta så har jag börjat med en webshop.
+
+## Vad gick bra/dåligt?
+
+Det som gick bra var att jag kunde jobba med mitt reviewsystem och komma ganska långt med tidseffektivitet och på så sätt inte behöva jobba så mycket hemma som jag trodde förra gången. Jag kunde också få en större överblick över hur strukturen som jag resonerade över i det förra inlägget vilket gjorde att det blir lättare att förstå hur min applikation fungerar och vad jag ska göra vilket i sin tur leder till att jag kan hjälpa mig själv istället för att lägga onödig tid på att vänta på hjälp från lärare eller att andra kompisar ska behöva sätta sig in i mitt projekt för att senare kunna hjälpa mig. Trots den stora översikten så var det ändå en saker som gick mindre bra. En exempelvis var att jag tog på mig flera koncept på hemsidan samtidigt vilket blev ganska förvirrande för var jag arbetade och vad mitt nästa steg skulle vara för att jag trodde att jag jobbade på en annan feature. Det ledde till att jag behövde köra byebug på flera ställen och saktade ner min arbetshastighet som jag egentligen inte behövde.
+
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång ska jag fokusera på att jobba med en sak i taget med samma överblick över projektet som jag hade innan. Jag ska även börja nästa gång med att färdigställa mitt reviewsystem för att jag inte ska kunna blanda ihop min webshop med mitt reviewsystem och bli förvirrad. Därefter ska jag fortsätta med webshopen men också gå igenom manuellt på papper hur databasen ska vara uppbyggd för att min databas ska fungera på det sättet som jag vill. I samband med detta måste jag tänka på hur jag ska kunna bestämma när en person är inloggad och när de inte är det för att göra sidan mer säker och så att David inte ska kunna hacka mig när han vill. 
+
+
 # [2019-04-11] Lektionsarbete
 
 ## Vad har jag gjort idag?
