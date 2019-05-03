@@ -1,3 +1,17 @@
+# [2019-05-02] Lektionsarbete
+
+## Vad har jag gjort idag?
+
+Idag har jag färdigställt mitt projekt och finslipat de sista detaljerna för att kunna skapa en strukturerad och säker sida som jag kan lämna in imorgon. Jag har fixat routingen så att det är enkelt att följa men också fixat så att man kan kontrollera att rätt användare är inloggad och dessutom så att man inte kan kolla på andras carts i webshopen vilket inte går att göra i en "vanlig applikation" om man ser mer professionellt sett då. Jag har funderat på vilka sista valderingar som har krävts men också kunnat definiera vad som behövs för att uppnå samtliga kunskapskrav så att jag inte behöver ta mer energi eller tid från andra kurser som är krävande just nu. Jag kunde även reflektera över arbete över lag för att se om det är några features som saknas eller som inte ser ut som de skulle som jag planerade från början vilket visade sig att det inte var. 
+
+## Vad gick bra/dåligt?
+
+Det som gick bra var att jag kunde färdigställa min sida med det som jag ville ha och dessutom lärde mig många nya metoder och alternativ till lösningar som jag inte kunde innan. Jag har även haft tid att börja kolla på sätt för att kontrollera min kod för att slippa kolla genom att manuellt göra alla de features som jag vill testa, men jag kom inte så mycket längre än med initeringsstadiet på det området. Det som också var bra att jag kunde hjälpa andra som behövde hjälp och därmed lära sig mer själv eftersom att lära andra är bästa sättet att lära sig själv. Det som gick mindre bra med applikationen över lag var att planeringen inte gick som den var tänkt från början och jag fick iterera den flera gånger vilekt sänkte hastigheten för projektet och jag kände att jag hade kunnat hinna med så mycket mer om jag bara hade planerat ordentligt från början och inte varit så ivrig med att börja koda. Jag fick inte heller chansen att kunna börja kontrollera min egna kod på ett effektiv sätt eftersom att jag inte hade tänkt på alla faktorer som spelade in men samtidigt så hade jag inte den kunskapen från början så det är ganska enkelt att säga att det gick dåligt på grund av det. 
+
+## Vad ska jag göra nästa gång?
+
+Nästa lektion ska jag förbereda mig inför om jag måste komplettera något eller om mina uppfattningar om kunskapskraven är likadana som lärarnas och jag slipper göra komplettering. 
+
 # [2019-04-25] Lektionsarbete
 
 ## Vad har jag gjort idag?
